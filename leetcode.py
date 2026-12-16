@@ -14,7 +14,7 @@ print("-------------------------------------------------------------")
 
 def searchInsert(self, nums: list[int], target: int) -> int:
     for i in range(0,len(nums)-1):
-        return nums[i] == target:
-            return i
+        if nums[i] == target:
+            return 
         else:
             return len(nums)
