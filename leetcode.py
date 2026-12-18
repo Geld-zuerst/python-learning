@@ -8,13 +8,18 @@
 
 # s = "A man, a plan, a canal: Panama"
 # print(is_palindrome(s))
-print("-------------------------------------------------------------")
-# Given a sorted array of distinct integers and a target value, 
-# return the index if the target is found. If not, return the index where it would be if it were inserted in order.
 
-def searchInsert(self, nums: list[int], target: int) -> int:
-    for i in range(0,len(nums)-1):
-        if nums[i] == target:
-            return 
-        else:
-            return len(nums)
+def generate_pascals_triangle(numRows):
+    triangle = []
+
+    for i in range(numRows):
+        row = [1] * (i + 1)
+        for j in range(1, i):
+            row[j] = triangle[i - 1][j - 1] + triangle[i - 1][j]
+        triangle.append(row)
+
+    return triangle
+
+
+numRows = 5
+print(generate_pascals_triangle(numRows))
